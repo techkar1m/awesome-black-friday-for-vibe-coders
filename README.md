@@ -269,9 +269,9 @@ No code required. Promotion ends Dec 6.
 
   > 30% off the first year of annual Pro and Team plans, code `DINOFRIDAY30`, ends Dec 3
 
-- <picture><img src="https://www.google.com/s2/favicons?domain=scanify.to&sz=64" width="16" height="16" alt=""></picture> [Scanify](https://scanify.to/pricing) - Checks a link, file, QR code or IP against 95+ antivirus engines, with a 0-100 risk score.
+- <picture><img src="https://www.google.com/s2/favicons?domain=scanify.to&sz=64" width="16" height="16" alt=""></picture> [Scanify](https://scanify.to/checkout?plan=lifetime&code=HOLIDAY) - Checks a link, file, QR code or IP for scams and malware, with a 0-100 risk score.
 
-  > ~~$29~~ $14.50 Lifetime Pro (50% off), code `HOLIDAY`, ends Jan 2
+  > ~~$29~~ $14.50 Lifetime Pro (50% off), code `HOLIDAY`, ends Jan 1
 
 - <picture><img src="https://www.google.com/s2/favicons?domain=devicemcp.ai&sz=64" width="16" height="16" alt=""></picture> [Device MCP](https://devicemcp.ai/) - MCP server that lets AI agents tap, type, and test on real iPhones and iPads.
 
